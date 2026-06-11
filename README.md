@@ -10,7 +10,7 @@ https://fakestoreapi.com
 Cara Menjalankan Aplikasi
 
 1. Clone Repository
-git clone https://github.com/USERNAME/REPOSITORY.git
+git clone https://github.com/Cindryl-Kolondam/Rey-Product.git
 
 
 2. Masuk ke Folder Project
