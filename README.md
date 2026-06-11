@@ -1,16 +1,126 @@
-# React + Vite
+Rey-Product - Product Catalog App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Deskripsi Proyek
+FakeShopee merupakan aplikasi katalog produk berbasis web yang dibuat menggunakan React JS, Vite, Axios, dan Fake Store API. Aplikasi ini menampilkan daftar produk dalam tampilan yang menyerupai marketplace modern serta menyediakan fitur pencarian, filter kategori, sorting harga, detail produk, dan simulasi keranjang belanja.
 
-Currently, two official plugins are available:
+API yang digunakan:
+https://fakestoreapi.com
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## React Compiler
+Cara Menjalankan Aplikasi
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. Clone Repository
+git clone https://github.com/USERNAME/REPOSITORY.git
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+2. Masuk ke Folder Project
+cd rey-product
+
+
+3. Install Dependencies
+npm install
+
+
+4. Jalankan Aplikasi
+npm run dev
+
+5. Buka Browser
+http://localhost:5173
+
+
+Teknologi yang Digunakan
+
+* React JS
+* Vite
+* Axios
+* Fake Store API
+* React Toastify
+* CSS
+
+---
+
+Fitur-Fitur yang Diimplementasikan
+
+Fitur Wajib
+
++ Product List
+Menampilkan seluruh produk dari Fake Store API lengkap dengan gambar, nama produk, harga, dan rating.
+
++ Loading Indicator
+Menampilkan indikator loading saat data sedang diambil dari API.
+
++ Error Handling
+Menampilkan pesan kesalahan apabila terjadi kegagalan saat mengambil data.
+
++ Category Filter
+Memfilter produk berdasarkan kategori yang tersedia dari API.
+
++ Search Produk
+Mencari produk berdasarkan nama atau judul produk.
+
++ Product Detail Modal
+Menampilkan informasi lengkap produk dalam modal popup.
+
+Responsive Grid Layout
+
+* Desktop : 4 kolom
+* Tablet : 2 kolom
+* Mobile : 1 kolom
+
+
+
+### Fitur Tambahan
+
++  Sorting Harga
+
+* Harga Termurah → Termahal
+* Harga Termahal → Termurah
+
++ Pagination
+
+* Menampilkan produk per halaman
+* Navigasi halaman produk
+
++ Add To Cart
+
+* Simulasi penambahan produk ke keranjang
+* Notifikasi menggunakan React Toastify
+
+---
+
+## Struktur Project
+
+```text
+src
+│
+├── components
+│   ├── Navbar.jsx
+│   ├── Banner.jsx
+│   ├── Sidebar.jsx
+│   ├── ProductCard.jsx
+│   ├── ProductModal.jsx
+│   └── Pagination.jsx
+│
+├── services
+│   └── api.js
+│
+├── App.jsx
+├── App.css
+└── main.jsx
+```
+
+---
+
+## Hasil
+
+Aplikasi berhasil mengimplementasikan seluruh fitur wajib yang diminta pada praktikum serta beberapa fitur tambahan untuk meningkatkan pengalaman pengguna. Tampilan website dibuat menyerupai marketplace modern sehingga lebih menarik dan responsif pada berbagai ukuran perangkat.
+
+---
+
+## Author
+
+Nama : Cindryl Reylandi Kolondam
+
+Mata Kuliah : Praktikum Pemrograman Web / React JS
+
+Tahun : 2026
